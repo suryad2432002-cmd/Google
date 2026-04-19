@@ -1,0 +1,134 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    font-family: "Montserrat", sans-serif;
+    background-color: rgb(43, 42, 42);
+    color: white;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+.navbar__1 {
+    display: flex;
+    gap: 30px;
+    font-size: large;
+    padding: 10px;
+}
+
+.navbar__2 {
+    display: flex;
+    gap: 30px;
+    font-size: large;
+    padding: 10px;
+    color: white;
+}
+
+.navbar__1 :hover,
+.navbar__2 :hover {
+    color: blue;
+    text-decoration: underline blue 1px;
+
+}
+
+.google {
+    display: flex;
+    width: 100%;
+    padding: 20px;
+    justify-content: center;
+    font-size: xxx-large;
+    font-width: 5px;
+
+}
+
+.search {
+    background-color: rgb(221, 220, 220);
+    display: flex;
+    justify-content: space-between;
+    width: 50%;
+    margin-left: 25%;
+    border: solid rgb(221, 220, 220) 1px;
+    border-radius: 30px;
+    color: aqua;
+
+}
+
+.search__1 input {
+    margin-left: 10px;
+    background-color: rgb(221, 220, 220);
+    color: rgb(12, 12, 12);
+    border: transparent;
+    outline: none;
+    width: 470px;
+
+}
+
+
+
+.search__1 {
+    display: flex;
+    gap: 20px;
+    font-size: x-large;
+    padding: 10px;
+    background-color: rgb(221, 220, 220);
+    border-radius: 20px;
+}
+
+.search__2 {
+    display: flex;
+    gap: 30px;
+    font-size: x-large;
+    padding: 10px;
+    background-color: rgb(221, 220, 220);
+    border-radius: 20px;
+}
+.section{
+    display: flex;
+    margin-top: 50px;
+    justify-content: center;
+    gap: 30px;
+
+    
+}
+.section p{
+    background-color: gray;
+    padding: 8px;
+    border-radius: 10px;
+}
+.lang{
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+    text-align: center;
+    gap: 10px;
+}
+.lang h6{
+    color: blue;
+}
+.india{
+    
+    margin-top: 150px;
+padding: 20px;
+background-color: black;
+border-bottom: solid white 1px;
+}
+.india p{
+    background-color: black;
+}
+.footer{
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;  
+    background-color: black;  
+}
+.footer__1,.footer__2{
+    display: flex;
+    gap: 30px;
+    background-color: black;
+}
+.footer p{
+    background-color: black;
+}
